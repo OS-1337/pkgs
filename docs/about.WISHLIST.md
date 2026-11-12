@@ -32,7 +32,7 @@ The following TAGs are defined:
   - `media` (Media playback/editing programs)
 - `other` (any other categoty or uncategorized = default)
   - `config` (A specific configuration/setup for a different package that necessitates it.)
-    - It must include said dependent program as part of it. I.e. `NvChad` will install it's own `neovim` and set it up to have it's configuration loaded.
+    - It must include said dependent program as part of it.
 
 ####	GROUP
 This is intended to seperate the packages for prioritization and whether or not they are included.

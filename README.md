@@ -53,6 +53,12 @@ We do believe in the freedom of authors to choose their license as they see fit,
     - [AGPL (v3)](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License)
   - "Anti-Free Licenses" that basically act as a leverage to prevent competitors from offering a better service or product and thus are cleary violating the [OSI's Open Source Definition](https://en.wikipedia.org/wiki/The_Open_Source_Definition).
     - Espechally [SSPL](https://en.wikipedia.org/wiki/Server_Side_Public_License) and other "Source Available" - Licenses which don't allow much beyond "compile it yourself for your system" and/or "[non-commercial] self-hosting".
+####  NO *"AI"* Slop Code is allowed *at all* - *NO EXCEPTIONS!*
+- If you can't be assed to write your own code, we won't even consider it!
+  - *"AI"* Slop is *literally* stolen labour (if not slave labour!) and thus *inherently irredeemable* when it comes to both *ethics* and *security*.
+- Any repository that accepts code from [`claude`](https://github.com/claude), Copilot or other Slop Generators must be treated as malicious and hostile.
+  - Attempts to circumvent this ban will be met with the maximum permissible, *foreseeable consequences* possible under the laws the maintainer resides under.
+
 ####
 ##### Furthermore we don't want to support or be complicit in [Enshittification](https://en.wikipedia.org/wiki/Enshittification) so we won't allow bloated & single-use applications that have [Vendor Lock-In](https://en.wikipedia.org/wiki/Vendor_lock-in) or "[Provider Lock-In](https://en.wikipedia.org/wiki/SIM_lock)" of any kind.
 So please understand that we won't support like [Signal](https://en.wikipedia.org/wiki/Signal_(software)) or [Discord](https://en.wikipedia.org/wiki/Discord) clients, but would allow CLI/TUI-based Clients for [XMPP](https://profanity-im.github.io/) or [Zulip](https://github.com/zulip/zulip-terminal).
