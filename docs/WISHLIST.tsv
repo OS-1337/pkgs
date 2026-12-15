@@ -69,6 +69,7 @@ libreboot	boot	extra	GPLv3	https://github.com/merge/skulls/releases	-	-	Libreboo
 links	browser	extra	GPLv2+	-	https://links.twibright.com/download.php	-	Links is a TUI browser.
 linux_logo	utility	extra	GPLv2	https://github.com/deater/linux_logo.git	-	-	Outputing a nice logo for the distro.
 ltfs	filesystem	extra	BSD	https://github.com/LinearTapeFileSystem/ltfs.git	https://github.com/LinearTapeFileSystem/ltfs.git	-	Reference Implementation for [LTFS](https://en.wikipedia.org/wiki/Linear_Tape_File_System) for Linux.
+melt	utility	extra	MIT	https://github.com/charmbracelet/melt.git	https://github.com/charmbracelet/melt/releases	-	Backup and Restore Ed25519 – SSH Keys with BIP-39 Seed Mnemonic Phrases.
 micro	editor	extra	MIT	https://github.com/zyedidia/micro.git	https://github.com/zyedidia/micro/releases	-	A modern and intuitive terminal-based text editor, not dissimilar from nano.
 mkp224o	encryption	extra	CC0	https://github.com/cathugger/mkp224o.git	https://github.com/cathugger/mkp224o/releases	-	vanity address generator for tor onion v3 (ed25519) OnionServices.
 mle	editor	extra	Apache 2.0	https://github.com/adsr/mle.git	https://github.com/adsr/mle/releases	-	A flexible terminal-based text editor written in C
@@ -84,6 +85,7 @@ ohmyzsh	config	extra	MIT	https://github.com/ohmyzsh/ohmyzsh.git	https://ohmyz.sh
 oshi	server	extra	WTFPL	https://github.com/somenonymous/OshiUpload.git	-	-	A Filehosting & -Sharing Server written in Perl. Supports up- and downloads via curl. Reference Instance can be found at oshi.at.
 pass	encryption	extra	GPLv2+	https://git.zx2c4.com/password-store/	https://www.passwordstore.org/	-	pass is a password and credentials manager that utilizes GnuPG-encrypted files to store the credentials and can be used with git and rsync to version and sync them.
 pipewire	server	extra	MIT	https://gitlab.freedesktop.org/pipewire/pipewire.git	https://gitlab.freedesktop.org/pipewire/pipewire/-/releases	-	PipeWire is the new multimedia framework to handle audio and video playback and recording on Linux. It replaces, ALSA, OSS, PulseAudio, Jack & Gstreamer.
+pop	email	extra	MIT	https://github.com/charmbracelet/pop.git	https://github.com/charmbracelet/pop/releases	-	A nifty tool for sending eMails from the command line.
 profanity-im	chat	extra	GPLv3	https://github.com/profanity-im/profanity.git	https://github.com/profanity-im/profanity/releases	-	A TUI based XMPP client.
 proxychains-ng	network	extra	GPLv2	https://github.com/rofl0r/proxychains-ng.git	https://github.com/rofl0r/proxychains-ng/releases	-	proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies.
 pure-ftpd	server	extra	ISC	https://github.com/jedisct1/pure-ftpd.git	https://github.com/jedisct1/pure-ftpd/releases	-	A simple FTP server that is designed with security in mind and can run entirely within non-privilegued user accounts.
@@ -93,6 +95,7 @@ pxelinux	boot	extra	GPLv2+	http://repo.or.cz/syslinux.git	https://www.kernel.org
 rdiff-backup	backup	extra	GPLv2+	https://github.com/rdiff-backup/rdiff-backup.git	https://github.com/rdiff-backup/rdiff-backup/releases	-	A Backup Software that uses *reverse deltas* to offer a consistent backup. Requires Python.
 ryn27	network	extra	MIT	https://github.com/ruyynn/RYN27.git	https://github.com/ruyynn/RYN27/releases	-	Open source CLI tool for information gathering — WHOIS, DNS, IP geolocation, port scanning, technology detection, and more. Built for bug bounty hunters, CTF players, and security researchers.
 silkguardian	kernel	extra	MIT	https://github.com/NateBrune/silk-guardian.git	-	-	Kernel Module that prevents system tampering with USB devices.
+skate	utility	extra	MIT	https://github.com/charmbracelet/skate.git	https://github.com/charmbracelet/skate/releases	-	A personal key value store.
 skulls	boot	extra	GPLv3	https://github.com/merge/skulls.git	https://github.com/merge/skulls/releases	-	prebuilt coreboot images (basically minimalist version of heads).
 stork	server	extra	MPL 2.0	https://gitlab.isc.org/isc-projects/stork.git	downloads.isc.org/isc/stork/	-	Stork is a Web-based GUI to manage Kea DHCP Server settings.
 syslinux	boot	extra	GPLv2+	http://repo.or.cz/syslinux.git	https://www.kernel.org/pub/linux/utils/boot/syslinux/	-	SYSLINUX is a bootloader for blooting Linux from FAT Filesystems. Initially used for OS/1337.
