@@ -65,6 +65,7 @@ isolinux	boot	extra	GPLv2+	-	https://www.kernel.org/pub/linux/utils/boot/syslinu
 jp2a	utility	extra	GPLv2	https://github.com/cslarsen/jp2a.git	-	-	converts JPEG images to ASCII art.
 kakoune	editor	extra	Unilicense	https://github.com/mawww/kakoune.git	https://github.com/mawww/kakoune/releases	-	A vi-style model editor with some nifty tricks.
 kea	server	extra	MPL 2.0	https://gitlab.isc.org/isc-projects/kea.git	https://downloads.isc.org/isc/kea/cur/	-	Kea replaces isc-dhcp as DHCP server.
+kryptor	utility	extra	GPLv3	https://github.com/samuel-lucas6/Kryptor.git	https://github.com/samuel-lucas6/Kryptor/releases	-	Kryptor aims to be a simple, cross platform file encryption & decryption tool.
 libreboot	boot	extra	GPLv3	https://github.com/merge/skulls/releases	-	-	Libreboot is a coreboot distribution composed mostly of FLOSS parts (with exception to microcode updates).
 links	browser	extra	GPLv2+	-	https://links.twibright.com/download.php	-	Links is a TUI browser.
 linux_logo	utility	extra	GPLv2	https://github.com/deater/linux_logo.git	-	-	Outputing a nice logo for the distro.
